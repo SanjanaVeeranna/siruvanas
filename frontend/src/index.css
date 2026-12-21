@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+/* ---------- Siruvanas design tokens (become utilities: bg-mauve, text-rose, font-serif…) ---------- */
+@theme {
+  --color-ivory: #fdf3ec;
+  --color-ivory2: #faeadf;
+  --color-paper: #fffaf6;
+  --color-blush: #f4c9c6;
+  --color-rose: #b0566a;
+  --color-mauve: #6b2f3a;
+  --color-deep: #3f1620;
+  --color-sage: #a9b8a0;
+  --color-sage-deep: #6f8269;
+  --color-line: #ecd5cb;
+  --color-ink: #2b1519;
+  --color-muted: #5c3d44;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+
+  --shadow-soft: 0 18px 50px -24px rgba(139, 90, 95, 0.35);
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-fall: fall linear infinite;
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-spin-slow: spin 16s linear infinite;
+
+  @keyframes float { 50% { transform: translateY(-12px); } }
+  @keyframes fall { to { transform: translateY(115vh) rotate(420deg) translateX(60px); } }
+  @keyframes marquee { to { transform: translateX(-33.333%); } }
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(900px 600px at 100% 0%, rgba(244, 201, 198, 0.35), transparent 70%),
+      radial-gradient(800px 600px at 0% 60%, rgba(169, 184, 160, 0.18), transparent 70%),
+      var(--color-ivory);
+    background-attachment: fixed;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--color-mauve);
+    line-height: 1.12;
+    margin-bottom: 0.5em;
+  }
+  h1 { font-size: clamp(2.2rem, 6.5vw, 5.2rem); letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.75rem, 4vw, 3.1rem); }
+  h3 { font-size: clamp(1.3rem, 2.2vw, 1.6rem); }
+  h1 em, h2 em { font-style: italic; color: var(--color-rose); }
+  p { margin-bottom: 1em; }
+  @media (min-width: 768px) { body { font-size: 18px; line-height: 1.7; } }
+  :focus-visible { outline: 2px solid var(--color-rose); outline-offset: 3px; border-radius: 6px; }
+}
+
+/* ---------- Demo invitation themes: each sets the colours the demo page reads via var() ---------- */
+.theme-rose  { --t1: #f9d9d6; --t2: #fdeee6; --acc: #c98f93; --acc-deep: #8b5a5f; }
+.theme-peach { --t1: #fde2cf; --t2: #fff1e4; --acc: #d9a07a; --acc-deep: #9a6445; }
+.theme-sage  { --t1: #dde7d6; --t2: #f4f1e6; --acc: #8fa588; --acc-deep: #566a50; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
