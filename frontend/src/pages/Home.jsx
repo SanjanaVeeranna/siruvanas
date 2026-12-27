@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { CtaBand, Faq, PackageCards } from '../components/Sections'
 import CtaLink from '../components/CtaLink'
-import DemoCard from '../components/DemoCard'
+import LiveSites from '../components/SiteCard'
 import { FloatingPetals, Icon, Lotus, Reveal, SectionHeading, Sparkle } from '../components/ui'
-import { BUSINESS_SERVICES, BUSINESS_TYPES, DEMOS, FEATURES, OCCASIONS, STEPS, SUPPORT, waLink } from '../data/content'
-import { btn, btnOutline, card, carousel, carouselItem, container, eyebrow, section, tint } from '../styles'
+import { BUSINESS_SERVICES, BUSINESS_TYPES, FEATURES, OCCASIONS, STEPS, SUPPORT, waLink } from '../data/content'
+import { btn, btnOutline, card, container, eyebrow, section, tint } from '../styles'
 
 function Hero() {
   return (
@@ -17,26 +17,27 @@ function Hero() {
       <div className={`${container} relative z-10 grid grid-cols-1 items-center gap-4 md:gap-12 md:grid-cols-[1.1fr_.9fr]`}>
         <div className="text-center md:text-left">
           <motion.span className={`${eyebrow} !text-[.82rem] !tracking-[.16em] md:!text-[.82rem] md:!tracking-[.22em]`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1 }}>
-            <Sparkle size={10} /> Websites for small businesses & celebrations
+            <Sparkle size={10} /> Websites, portfolios & celebrations
           </motion.span>
           <motion.h1 className="text-[2.75rem] leading-[1.05] md:text-[clamp(2.8rem,6.5vw,5.2rem)] md:leading-[1.12]" initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.1 }}>
             Beautiful websites for your <em>business & big moments.</em>
           </motion.h1>
           <motion.p className="mx-auto max-w-[540px] text-[1rem] text-ink md:mx-0 md:text-[1.2rem]" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.25 }}>
-            Siruvanas is a creative studio building elegant websites for small businesses, and personalised digital invitations for
+            Siruvanas is a creative studio building elegant websites for small businesses, portfolios for individuals and businesses, and personalised digital invitations for
             weddings, birthdays, baby showers and every milestone worth celebrating.
           </motion.p>
           <motion.div className="mt-5 flex flex-nowrap justify-center gap-2.5 md:mt-8 md:gap-4 md:justify-start" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.4 }}>
             <CtaLink to="/contact" className={`${btn} flex-1 whitespace-nowrap !px-2 !text-[.74rem] md:flex-none md:!px-8 md:!text-[.92rem]`}>
               Get your website
             </CtaLink>
-            <Link to="/demo/wedding" className={`${btnOutline} flex-1 whitespace-nowrap !px-2 !text-[.74rem] md:flex-none md:!px-8 md:!text-[.92rem]`}>
-              See a live demo
+            <Link to="/portfolio" className={`${btnOutline} flex-1 whitespace-nowrap !px-2 !text-[.74rem] md:flex-none md:!px-8 md:!text-[.92rem]`}>
+              See our work
             </Link>
           </motion.div>
           <motion.div className="mt-4 flex flex-wrap justify-center gap-2 md:hidden" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.7 }}>
             {[
-              ['Weddings', '/demo/wedding'],
+              ['Portfolios', '/contact'],
+              ['Weddings', '/contact?package=premium'],
               ['Birthdays', '/demo/birthday'],
               ['Baby showers', '/demo/baby'],
               ['Anniversaries', ''],
@@ -68,13 +69,13 @@ function Hero() {
 
 function Support() {
   return (
-    <section id="support" className="scroll-mt-14 bg-ivory2 py-10 md:py-20">
+    <section id="support" className="scroll-mt-14 bg-ivory2 pt-8 pb-3 md:pt-12 md:pb-4">
       <div className={`${container} text-center`}>
         <Reveal>
           <h2 className="mb-2 text-[clamp(1.6rem,4vw,3rem)]">
             When you need us, <em>we’re here</em>
           </h2>
-          <p className="mx-auto mb-6 max-w-[560px] text-[.95rem] text-muted md:mb-9 md:text-[1.05rem]">
+          <p className="mx-auto mb-4 max-w-[560px] text-[.95rem] text-muted md:mb-6 md:text-[1.05rem]">
             {SUPPORT.line}{' '}
             <a href={waLink()} target="_blank" rel="noreferrer" className="font-semibold text-rose underline-offset-4 hover:underline">
               Chat with us
@@ -107,7 +108,7 @@ function Support() {
 }
 
 function Marquee() {
-  const words = ['Business Websites', 'Weddings', 'Engagements', 'Birthdays', 'Baby Showers', 'Anniversaries', 'Housewarmings', 'E-cards']
+  const words = ['Business Websites', 'Portfolios', 'Weddings', 'Engagements', 'Birthdays', 'Baby Showers', 'Anniversaries', 'Housewarmings', 'E-cards']
   return (
     <div className="overflow-hidden border-y border-line bg-paper py-2.5 md:py-4" aria-hidden="true">
       <div className="flex w-max animate-marquee gap-6 font-serif text-[1.2rem] md:gap-10 md:text-[1.6rem] font-semibold italic text-mauve">
@@ -227,18 +228,12 @@ function Features() {
   )
 }
 
-function DemoPreview() {
+function CurrentWork() {
   return (
-    <section className={`${section} ${tint}`}>
+    <section className={`${tint} pt-3 pb-8 md:pt-4 md:pb-14`}>
       <div className={container}>
-        <SectionHeading eyebrow="Try one" title="Click, explore, imagine" text="These are live sample invitations. Open one and picture it with your names on it." />
-        <div className={carousel}>
-          {Object.entries(DEMOS).map(([key, d], i) => (
-            <Reveal key={key} delay={i * 0.1} className={carouselItem}>
-              <DemoCard id={key} d={d} />
-            </Reveal>
-          ))}
-        </div>
+        <SectionHeading eyebrow="Our current work" title="Click, explore, imagine" text="Real websites we have built. Open one and picture yours." />
+        <LiveSites />
       </div>
     </section>
   )
@@ -281,12 +276,12 @@ export default function Home() {
     <>
       <Hero />
       <Support />
+      <CurrentWork />
       <Marquee />
       <About />
       <Business />
       <Occasions />
       <Features />
-      <DemoPreview />
       <Process />
       <PackagesPreview />
       <Faq />

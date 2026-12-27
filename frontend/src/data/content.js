@@ -28,7 +28,7 @@ export const BUSINESS_TYPES = ['Boutiques', 'Home bakers', 'Salons & studios', '
 export const BUSINESS_SERVICES = [
   { title: 'Business website', text: 'A clean, mobile-friendly site that tells customers who you are and what you offer.' },
   { title: 'Catalogue & menu', text: 'Show products, services and prices, with a one-tap WhatsApp order button.' },
-  { title: 'Portfolio & gallery', text: 'Let your best work do the selling, beautifully presented.' },
+  { title: 'Portfolio websites', text: 'For individuals, businesses and more. Let your best work do the talking.' },
   { title: 'Enquiries & bookings', text: 'Contact forms and booking requests that land straight with you.' },
 ]
 
@@ -124,6 +124,7 @@ export const REVIEWS = [
 
 export const FAQS = [
   { q: 'Do you build websites for small businesses?', a: 'Yes. We create simple, beautiful websites for boutiques, home businesses, salons, photographers, tutors and more — with a catalogue, gallery, WhatsApp button and enquiry form.' },
+  { q: 'Do you build portfolio websites?', a: 'Yes. We create portfolio websites for individuals such as students, professionals, freelancers and artists, as well as for businesses and teams.' },
   { q: 'I don’t have a website or any content. Can you help?', a: 'Absolutely. Share your logo, photos and a few lines about your business, and we’ll shape the rest with you.' },
   { q: 'What is a digital invitation website?', a: 'A personal webpage for your event — with details, schedule, venue map, photos and RSVP — that you share as a single link instead of printed cards.' },
   { q: 'How long does it take?', a: 'E-cards are quick, and websites usually take a few days once we have your details. We confirm the timeline before we start.' },
@@ -133,31 +134,15 @@ export const FAQS = [
   { q: 'Do you do other occasions?', a: 'Absolutely — birthdays, baby showers, naming ceremonies, anniversaries, housewarmings and more.' },
 ]
 
+// Real websites we have built, shown as screenshot cards that open the live site.
+export const LIVE_SITES = [
+  { name: 'Srajan-Sanduk', label: 'Business website', url: 'https://srajan-sanduk.vercel.app/', image: '/srajan-sanduk.png' },
+  { name: 'Sanjana.V', label: 'Portfolio website', url: 'https://sanjana-portfolio-wine.vercel.app/portfolio/sanjana.v', image: '/sanjana-portfolio.png' },
+  { name: 'Siruvanas', label: 'Studio website', url: 'https://siruvanas.vercel.app/', image: '/siruvanas.png' },
+]
+
 // Demo invitation sites shown at /demo/:type
 export const DEMOS = {
-  wedding: {
-    label: 'Wedding',
-    theme: 'rose',
-    kicker: 'We are getting married',
-    names: 'Ananya & Karthik',
-    date: '2027-02-14T10:00:00',
-    dateText: 'Sunday, 14 February 2027',
-    place: 'Chennai, Tamil Nadu',
-    intro: 'Together with our families, we joyfully invite you to celebrate the beginning of our forever.',
-    storyTitle: 'Our Story',
-    story: [
-      { when: '2019', title: 'We met', text: 'A rainy evening, a shared umbrella, and a conversation that never really ended.' },
-      { when: '2023', title: 'The proposal', text: 'Under a sky full of lanterns, one question and one very happy yes.' },
-      { when: '2027', title: 'Forever begins', text: 'And now, we would love to begin it with you beside us.' },
-    ],
-    events: [
-      { name: 'Mehendi', time: '12 Feb · 4:00 PM', venue: 'The Garden Courtyard' },
-      { name: 'Sangeet', time: '13 Feb · 7:00 PM', venue: 'Rosewood Banquet Hall' },
-      { name: 'Wedding Ceremony', time: '14 Feb · 10:00 AM', venue: 'Rosewood Banquet Hall' },
-      { name: 'Reception', time: '14 Feb · 7:30 PM', venue: 'Rosewood Banquet Hall' },
-    ],
-    rsvpCta: 'Will you celebrate with us?',
-  },
   birthday: {
     label: 'Birthday',
     theme: 'peach',

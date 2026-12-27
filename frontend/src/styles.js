@@ -2,8 +2,8 @@
 
 export const container = 'mx-auto w-[min(1160px,92%)]'
 export const narrow = 'mx-auto w-[min(820px,92%)]'
-export const section = 'relative py-11 md:py-28'
-export const sectionTight = 'relative pt-2 pb-11 md:pb-28'
+export const section = 'relative py-8 md:py-14'
+export const sectionTight = 'relative pt-2 pb-8 md:pb-14'
 export const tint = 'bg-ivory2'
 export const grid3 = 'grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-3'
 // Mobile: swipeable row that peeks the next card. Desktop: normal grid.
