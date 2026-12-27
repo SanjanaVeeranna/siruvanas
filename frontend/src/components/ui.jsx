@@ -37,7 +37,7 @@ export function Lotus({ className = '' }) {
 
 export function SectionHeading({ eyebrow, title, text, center = true }) {
   return (
-    <Reveal className={`mb-7 md:mb-12 ${center ? 'text-center' : ''}`}>
+    <Reveal className={`mb-5 md:mb-8 ${center ? 'text-center' : ''}`}>
       {eyebrow && (
         <span className={eyebrowCls}>
           <Sparkle size={10} /> {eyebrow} <Sparkle size={10} />

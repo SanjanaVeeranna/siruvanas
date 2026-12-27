@@ -9,7 +9,7 @@ import { btn, btnOutline, card, container, eyebrow, section, tint } from '../sty
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[radial-gradient(900px_500px_at_85%_20%,rgba(244,201,198,.55),transparent_70%),radial-gradient(700px_400px_at_5%_90%,rgba(169,184,160,.25),transparent_70%)] pt-24 pb-9 md:pt-44 md:pb-20">
+    <section className="relative overflow-hidden bg-[radial-gradient(900px_500px_at_85%_20%,rgba(244,201,198,.55),transparent_70%),radial-gradient(700px_400px_at_5%_90%,rgba(169,184,160,.25),transparent_70%)] pt-20 pb-9 md:pt-32 md:pb-12">
       <FloatingPetals />
       <a href="#support" aria-label="Scroll down" className="absolute bottom-3 left-1/2 z-10 -translate-x-1/2 animate-bounce text-rose md:hidden">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
@@ -37,7 +37,7 @@ function Hero() {
           <motion.div className="mt-4 flex flex-wrap justify-center gap-2 md:hidden" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.7 }}>
             {[
               ['Portfolios', '/contact'],
-              ['Weddings', '/contact?package=premium'],
+              ['Weddings', '/demo/wedding'],
               ['Birthdays', '/demo/birthday'],
               ['Baby showers', '/demo/baby'],
               ['Anniversaries', ''],
@@ -52,7 +52,7 @@ function Hero() {
             })}
           </motion.div>
         </div>
-        <motion.div className="order-first mx-auto w-full max-w-[110px] md:order-none md:max-w-none" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, delay: 0.2 }}>
+        <motion.div className="order-first mx-auto w-full max-w-[110px] md:order-none md:max-w-[420px]" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, delay: 0.2 }}>
           <div className="relative mx-auto w-full max-w-[520px] animate-float">
             <div aria-hidden="true" className="absolute -inset-[12%] -z-10 animate-pulse rounded-full bg-blush/70 blur-2xl" />
             <div
@@ -69,7 +69,7 @@ function Hero() {
 
 function Support() {
   return (
-    <section id="support" className="scroll-mt-14 bg-ivory2 pt-8 pb-3 md:pt-12 md:pb-4">
+    <section id="support" className="scroll-mt-14 bg-ivory2 pt-8 pb-5 md:pt-10 md:pb-7">
       <div className={`${container} text-center`}>
         <Reveal>
           <h2 className="mb-2 text-[clamp(1.6rem,4vw,3rem)]">
@@ -192,7 +192,7 @@ function Occasions() {
         <div className="grid grid-cols-2 gap-3 md:gap-6 lg:grid-cols-3">
           {OCCASIONS.map((o, i) => (
             <Reveal key={o.key} delay={(i % 3) * 0.1}>
-              <div className={`${card} !p-4 transition duration-400 hover:-translate-y-1.5 hover:border-rose md:!p-8`}>
+              <div className={`${card} !p-4 transition duration-400 hover:-translate-y-1.5 hover:border-rose md:!p-6`}>
                 <span className="font-serif text-[.95rem] text-rose italic md:text-[1.1rem]">{String(i + 1).padStart(2, '0')}</span>
                 <h3 className="mb-1 text-[1.15rem] md:text-[1.6rem]">{o.title}</h3>
                 <p className="mb-0 text-[.82rem] leading-snug text-muted md:text-base">{o.blurb}</p>
@@ -230,7 +230,7 @@ function Features() {
 
 function CurrentWork() {
   return (
-    <section className={`${tint} pt-3 pb-8 md:pt-4 md:pb-14`}>
+    <section className={`${tint} pt-2 pb-8 md:pt-2 md:pb-12`}>
       <div className={container}>
         <SectionHeading eyebrow="Our current work" title="Click, explore, imagine" text="Real websites we have built. Open one and picture yours." />
         <LiveSites />

@@ -143,6 +143,29 @@ export const LIVE_SITES = [
 
 // Demo invitation sites shown at /demo/:type
 export const DEMOS = {
+  wedding: {
+    label: 'Wedding',
+    theme: 'rose',
+    kicker: 'We are getting married',
+    names: 'Ananya & Karthik',
+    date: '2027-02-14T10:00:00',
+    dateText: 'Sunday, 14 February 2027',
+    place: 'Chennai, Tamil Nadu',
+    intro: 'Together with our families, we joyfully invite you to celebrate the beginning of our forever.',
+    storyTitle: 'Our Story',
+    story: [
+      { when: '2019', title: 'We met', text: 'A rainy evening, a shared umbrella, and a conversation that never really ended.' },
+      { when: '2023', title: 'The proposal', text: 'Under a sky full of lanterns, one question and one very happy yes.' },
+      { when: '2027', title: 'Forever begins', text: 'And now, we would love to begin it with you beside us.' },
+    ],
+    events: [
+      { name: 'Mehendi', time: '12 Feb · 4:00 PM', venue: 'The Garden Courtyard' },
+      { name: 'Sangeet', time: '13 Feb · 7:00 PM', venue: 'Rosewood Banquet Hall' },
+      { name: 'Wedding Ceremony', time: '14 Feb · 10:00 AM', venue: 'Rosewood Banquet Hall' },
+      { name: 'Reception', time: '14 Feb · 7:30 PM', venue: 'Rosewood Banquet Hall' },
+    ],
+    rsvpCta: 'Will you celebrate with us?',
+  },
   birthday: {
     label: 'Birthday',
     theme: 'peach',

@@ -10,7 +10,7 @@ export default function Portfolio() {
     <>
       <section className={`${pageHead} pb-11 md:pb-28`}>
         <div className={container}>
-          <SectionHeading eyebrow="Our work" title="Websites you can actually open" text="Every one below is a working website — tap through it the way your visitors would." />
+          <SectionHeading eyebrow="Our work" title="Websites and invitations you can open" text="Real websites we have built, and sample invitations you can tap through." />
         </div>
         <div className={container}>
         <div className="mb-6 md:mb-10">
@@ -24,7 +24,7 @@ export default function Portfolio() {
           ))}
         </div>
         </div>
-        <p className="mt-8 text-center text-sm text-muted">More designs — weddings, engagements, anniversaries, housewarmings — coming soon. ♡</p>
+        <p className="mt-8 text-center text-sm text-muted">More designs — business sites, engagements, anniversaries, housewarmings — coming soon. ♡</p>
       </section>
       <CtaBand />
     </>
