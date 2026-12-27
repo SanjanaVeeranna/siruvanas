@@ -4,7 +4,7 @@ import { CtaBand, Faq, PackageCards } from '../components/Sections'
 import CtaLink from '../components/CtaLink'
 import LiveSites from '../components/SiteCard'
 import { FloatingPetals, Icon, Lotus, Reveal, SectionHeading, Sparkle } from '../components/ui'
-import { BUSINESS_SERVICES, BUSINESS_TYPES, FEATURES, OCCASIONS, STEPS, SUPPORT, waLink } from '../data/content'
+import { SITE, BUSINESS_SERVICES, BUSINESS_TYPES, FEATURES, OCCASIONS, STEPS, SUPPORT } from '../data/content'
 import { btn, btnOutline, card, container, eyebrow, section, tint } from '../styles'
 
 function Hero() {
@@ -77,7 +77,7 @@ function Support() {
           </h2>
           <p className="mx-auto mb-4 max-w-[560px] text-[.95rem] text-muted md:mb-6 md:text-[1.05rem]">
             {SUPPORT.line}{' '}
-            <a href={waLink()} target="_blank" rel="noreferrer" className="font-semibold text-rose underline-offset-4 hover:underline">
+            <a href={SITE.instagramDm} target="_blank" rel="noreferrer" className="font-semibold text-rose underline-offset-4 hover:underline">
               Chat with us
             </a>{' '}
             whenever you need help.
@@ -151,7 +151,7 @@ function Business() {
           </h2>
           <p className="text-ink">
             No templates that look like everyone else’s. We design a simple, elegant site around your brand, so customers can find you,
-            trust you and reach you on WhatsApp in a tap.
+            trust you and message you in a tap.
           </p>
           <div className="mt-4 flex flex-wrap gap-1.5 md:mt-5 md:gap-2">
             {BUSINESS_TYPES.map((t) => (

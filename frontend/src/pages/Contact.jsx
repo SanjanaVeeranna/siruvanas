@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Icon, Reveal, SectionHeading } from '../components/ui'
 import { sendEnquiry } from '../api'
-import { PACKAGES, SITE, waLink } from '../data/content'
+import { PACKAGES, SITE } from '../data/content'
 import { btn, card, container, field, label, pageHead } from '../styles'
 
 const OCCASION_OPTIONS = ['Website for my business', 'Wedding', 'Engagement', 'Birthday', 'Baby shower / Naming ceremony', 'Anniversary', 'Housewarming', 'Something else']
@@ -32,10 +32,6 @@ export default function Contact() {
     }
   }
 
-  const waText = `Hi Siruvanas! I'm ${form.name || '…'}. I'd like help with: ${form.occasion.toLowerCase()} (${
-    PACKAGES.find((p) => p.key === form.package)?.name
-  }).${form.event_date ? ` Date: ${form.event_date}.` : ''}`
-
   return (
     <>
       <section className={`${pageHead} pb-11 md:pb-28`}>
@@ -56,8 +52,8 @@ export default function Contact() {
                   <input className={field} required value={form.name} onChange={set('name')} placeholder="Ananya" />
                 </label>
                 <label className={label}>
-                  WhatsApp number or email
-                  <input className={field} required value={form.contact} onChange={set('contact')} placeholder="+91 …" />
+                  Instagram ID or email
+                  <input className={field} required value={form.contact} onChange={set('contact')} placeholder="@yourid or you@example.com" />
                 </label>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <label className={label}>
@@ -93,8 +89,8 @@ export default function Contact() {
                 {status === 'error' && (
                   <p className="mb-0 text-[.92rem] text-[#a4474f]">
                     We couldn’t send that just now. Please message us directly on{' '}
-                    <a className="underline" href={waLink(waText)} target="_blank" rel="noreferrer">
-                      WhatsApp
+                    <a className="underline" href={SITE.instagramDm} target="_blank" rel="noreferrer">
+                      Instagram
                     </a>{' '}
                     instead.
                   </p>
@@ -107,10 +103,7 @@ export default function Contact() {
             <aside className="grid gap-2.5 py-1 md:gap-3.5 md:py-2">
               <h3>Prefer to chat?</h3>
               <p className="mb-0 text-muted">The quickest way to reach us is a message.</p>
-              <a className={contactLink} href={waLink(waText)} target="_blank" rel="noreferrer">
-                <Icon name="whatsapp" /> WhatsApp us
-              </a>
-              <a className={contactLink} href={SITE.instagram} target="_blank" rel="noreferrer">
+              <a className={contactLink} href={SITE.instagramDm} target="_blank" rel="noreferrer">
                 <Icon name="instagram" /> {SITE.handle}
               </a>
               <a className={contactLink} href={`mailto:${SITE.email}`}>

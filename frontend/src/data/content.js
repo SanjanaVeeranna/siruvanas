@@ -7,12 +7,9 @@ export const SITE = {
   subTagline: "Every moment has a story. Let's make yours beautiful.",
   instagram: 'https://instagram.com/made.by.siruvanas',
   // TODO: replace with your real details
-  whatsapp: '7483802292', // country code + number, no "+" or spaces
+  instagramDm: 'https://ig.me/m/made.by.siruvanas', // opens a direct message
   email: 'sanjanaveeranna14@gmail.com',
 }
-
-export const waLink = (text = "Hi Siruvanas! I'd like to know more about your website and invitation services.") =>
-  `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`
 
 // "We're here" strip on the home page — edit these to match what you can really promise.
 export const SUPPORT = {
@@ -51,7 +48,7 @@ export const FEATURES = [
 ]
 
 export const STEPS = [
-  { n: '01', title: 'Say hello', text: 'Message us on Instagram or WhatsApp and tell us about your business or celebration.' },
+  { n: '01', title: 'Say hello', text: 'Message us on Instagram and tell us about your business or celebration.' },
   { n: '02', title: 'Choose a package', text: 'Pick what suits you and share your details, photos and content.' },
   { n: '03', title: 'We design', text: 'We craft your website or invitation with your story, brand and colours.' },
   { n: '04', title: 'Review & refine', text: 'You see a preview and request revisions until it feels just right.' },

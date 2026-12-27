@@ -12,8 +12,8 @@ It is built mobile-first, since most visitors arrive from Instagram and WhatsApp
 - Home page with a hero, business-website services, celebration types, a how-to-order flow, packages and FAQs
 - Packages page with tabs for *businesses* and *celebrations*
 - "Our Work": three working sample invitations (wedding, birthday, baby shower) with a live countdown, event schedule, Google Maps links, photo gallery and a working RSVP form
-- Contact / enquiry form with a WhatsApp fallback
-- Mobile experience: swipeable card rows, full-screen first section on every page, floating WhatsApp button, scroll-progress bar
+- Contact / enquiry form with an Instagram fallback
+- Mobile experience: swipeable card rows, full-screen first section on every page, floating Instagram button, scroll-progress bar
 
 **Accounts**
 - Login and signup in a popup that opens over the current page, so visitors never lose their place

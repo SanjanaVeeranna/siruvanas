@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { Icon, Sparkle } from './ui'
-import { SITE, waLink } from '../data/content'
+import { SITE } from '../data/content'
 import { btn, btnSmall, container } from '../styles'
 import { useAuth } from '../auth/useAuth'
 import { useAuthModal } from '../auth/useAuthModal'
@@ -120,9 +120,6 @@ function Footer() {
           <a href={SITE.instagram} target="_blank" rel="noreferrer" className={footLink}>
             <Icon name="instagram" size={16} /> {SITE.handle}
           </a>
-          <a href={waLink()} target="_blank" rel="noreferrer" className={footLink}>
-            <Icon name="whatsapp" size={16} /> WhatsApp
-          </a>
           <a href={`mailto:${SITE.email}`} className={footLink}>
             <Icon name="mail" size={16} /> {SITE.email}
           </a>
@@ -144,13 +141,13 @@ export default function Layout() {
       </main>
       <Footer />
       <a
-        href={waLink()}
+        href={SITE.instagramDm}
         target="_blank"
         rel="noreferrer"
-        aria-label="Chat on WhatsApp"
-        className="fixed right-4 bottom-4 z-40 grid size-12 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_10px_24px_-8px_rgba(0,0,0,.45)] transition active:scale-90 before:absolute before:inset-0 before:-z-10 before:animate-ping before:rounded-full before:bg-[#25D366] before:opacity-40 md:right-6 md:bottom-6 md:size-14"
+        aria-label="Message us on Instagram"
+        className="fixed right-4 bottom-4 z-40 grid size-12 place-items-center rounded-full bg-linear-to-tr from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white shadow-[0_10px_24px_-8px_rgba(0,0,0,.45)] transition active:scale-90 before:absolute before:inset-0 before:-z-10 before:animate-ping before:rounded-full before:bg-[#dd2a7b] before:opacity-40 md:right-6 md:bottom-6 md:size-14"
       >
-        <Icon name="whatsapp" size={26} />
+        <Icon name="instagram" size={26} />
       </a>
     </>
   )
